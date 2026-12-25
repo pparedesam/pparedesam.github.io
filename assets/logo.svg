@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Paul Paredes">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#a3e635"/>
+    </linearGradient>
+  </defs>
+  <!-- hex shield -->
+  <path d="M32 3 57 17.5v29L32 61 7 46.5v-29Z" fill="#07110e" stroke="url(#g)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 9.5 51.5 20.8v22.4L32 54.5 12.5 43.2V20.8Z" fill="none" stroke="#34d399" stroke-opacity=".22" stroke-width="1"/>
+  <!-- angular P monogram -->
+  <path d="M22 46V18h14.5l6.5 6.5v8L36.5 39H29v7Zm7-14h5.6l2.4-2.4v-3.2L34.6 24H29Z" fill="url(#g)"/>
+  <!-- cursor block -->
+  <rect x="38" y="42" width="7" height="4" rx=".8" fill="#e8efec"/>
+</svg>
